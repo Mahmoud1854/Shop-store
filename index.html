@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+>
+</head>
+<body>
+    <!-- header -->
+    <header>
+        <nav>
+        <h1 class="navH1">Shop store</h1>
+        <ul>
+            <li class="catLi">categories
+                
+                    <ul class="drop">
+                        <li catA><a href="">Alll products</a></li>
+                        <li><a href="#All-Products">Electronics</a></li>
+                        <li><a href="#All-Products">Jewelry</a></li>
+                        <li><a href="#All-Products">Men clothes</a></li>
+                        <li><a href="#All-Products">Woman clothes</a></li>
+                    </ul>
+                
+            </li>
+            <li class="catLi">Shop
+                <ul class="drop">
+                    <li><a href="#All-Products">All products</a></li>
+                    <li><a href="#Best-sellers">Best sellers</a></li>
+                    <li><a href="">New arrivals</a></li>
+                </ul>
+            </li>
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+            <li><a href="">About</a></li>
+        </ul>
+        <input type="text" class="searchEngine" placeholder="Search products...." >
+        <img src="./magnifying-glass-solid-full.svg" alt="" class="icon" onclick="searchClick()">
+        <img src="./cart-shopping-solid-full.svg" alt="" class="icon-cart">
+        <!-- <i class="fa-solid fa-magnifying-glass"></i> -->
+
+        </nav>
+    </header>
+    <!-- Home-Page -->
+     <section class="homePage">
+        <h1>Welcome to shop store</h1>
+        <p>Discover amazing products at great prices</p>
+        <button>Shop now</button>
+     </section>
+     <br><br>
+     
+     <!-- <img src="./magnifying-glass-solid-full.svg" alt="" class="icon"> -->
+      <!-- Best sellers SECTION -->
+       <br><br><br>
+       <section id="Best-sellers">
+         <h1>Best sellers</h1>
+         <br><br>
+         <div class="container">
+            <div class="child">
+                <img src="./61jRzUzaolL._AC_SX679_.jpg" alt="" class="slimT">
+                <h2>Fjallraven - Foldsack No. 1 <br> Backpack</h2>
+                <span class="stars">★★★★☆</span>
+                <span class="num">(34)</span> 
+                   <p>$109.95</p>
+                   <button onclick="shirt()">add to cart</button>
+            </div>
+            
+            <div class="child">
+                <img src="./download.jpg" alt="" class="bag">
+                <h2>Fjallraven - Foldsack No. 1 <br> Backpack</h2>
+                <span class="stars">★★★★☆</span>
+                <span class="num">(56)</span>     
+                   <p>22$</p>
+                   <button onclick="bag()">add to cart</button>
+            </div>
+            
+            <div class="child">
+                <img src="./2Y497670Q-38AW_1_WIN22.png" alt="" class="slimTt">
+                <h2>Fjallraven - Foldsack No. 1 <br> Backpack</h2>
+                <span class="stars">★★★★☆</span>
+                <span class="num">(120)</span> 
+                   <p>50$</p>
+                   <button id="swit">add to cart</button>
+            </div>
+         </div>
+       </section>
+       <br><br><br><br>
+       <!-- All products section -->
+        <section id="All-Products">
+            <h1>All Products</h1>
+            <br>
+            <div class="butCont">
+                <button class="oddB" id="but1" >All Products</button> <!--1  -->
+                <!--  -->
+                <button class="allB" id="but2">Electronics</button> <!--2  -->
+                <button class="allB" id="but3">Jewelry</button> <!-- 3 -->
+                <button class="allB" id="but4">Women clothes</button>  <!-- 4 -->
+                <button class="allB" id="but5">Men clothes</button> <!-- 5 -->
+            </div>
+            <br><br>
+         <div class="container">
+            <div class="child">
+                <img src="./61jRzUzaolL._AC_SX679_.jpg" alt="" class="slimT">
+                <h2>Fjallraven - Foldsack No. 1 <br> Backpack</h2>
+                <span class="stars">★★★★☆</span>
+                <span class="num">(34)</span> 
+                   <p>$109.95</p>
+                   <button onclick="shirt()">add to cart</button>
+            </div>
+            
+            <div class="child">
+                <img src="./download.jpg" alt="" class="bag">
+                <h2>Fjallraven - Foldsack No. 1 <br> Backpack</h2>
+                <span class="stars">★★★★☆</span>
+                <span class="num">(56)</span>     
+                   <p>22$</p>
+                   <button onclick="bag()">add to cart</button>
+            </div>
+            
+            <div class="child">
+                <img src="./2Y497670Q-38AW_1_WIN22.png" alt="" class="slimTt">
+                <h2>Fjallraven - Foldsack No. 1 <br> Backpack</h2>
+                <span class="stars">★★★★☆</span>
+                <span class="num">(120)</span> 
+                   <p>50$</p>
+                   <button id="swit">add to cart</button>
+            </div>
+            <div class="child">
+                <img src="./61v1VWyZjfL._AC_SX679_.png" alt="" class="slimTtt">
+                <h2>Men Cottton Jacket</h2>
+                <span class="stars">★★★★★</span>
+                <span class="num">(5400)</span> 
+                   <p>65$</p>
+                   <button id="swit">add to cart</button>
+            </div>
+            <div class="child">
+                <img src="./P00985469.png" alt="" class="slimTtt">
+                <h2>Women's 3 in 1 Snowboard <br> Jacket</h2>
+                <span class="stars">★★★☆☆</span>
+                <span class="num">(20)</span> 
+                   <p>35$</p>
+                   <button id="swit">add to cart</button>
+            </div>
+            <div class="child">
+                <img src="./P01097029.png" alt="" class="slimTtt">
+                <h2>Mens Casual Premium  Slim white Fit T-Shirts</h2>
+                <span class="stars">★★★★</span>
+                <span class="num">(120)</span> 
+                   <p>70$</p>
+                   
+                   <button id="swit">add to cart</button>
+            </div>
+         </div>
+        <br><br><br>
+            
+        
+        
+        
+        <!-- contact section -->
+        <section id="contact">
+            <h1>Contact us</h1>
+            <br><br><br>
+            <div class="contactContainer">
+                <div class="contactChild" > 
+                    <br>
+                    <br>
+                    <h1 style="font-size: 32px; color: black; float: left; margin-top: -35px;
+                    padding-left: 10px;" >Get in touch</h1>
+                    <br><br>
+                    <div>
+                    <img src="./envelope-solid-full.svg" alt="" class="phoneIcon">
+                    
+                    <p style="color: #666; font-size: 20px;">Email: support@shopstore.com</p>
+                    </div>
+                    <br><br>
+                     <div>
+                    <img src="./phone-solid-full.svg" alt="" class="phoneIcon">
+                    <p style="color: #666; font-size: 20px;">Phone: +1 (555) 123-4567</p>
+                     </div>
+                     <br><br>
+                     <div>
+                        <img src="./location-dot-solid-full.svg" alt="" class="phoneIcon">
+                        <p style="color: #666; font-size: 20px;">Address: 123 Commerce St, 
+                            Shopping <br> City, SC 12345</p>
+                     </div>
+                </div>
+                <div class="contactChild">
+                    <br><br>
+                    <form action="">
+                    <input type="text" placeholder="Your name" required class="contactChildInput">
+                    <br><br>
+                    <input type="email" placeholder="Your E-mail" required class="contactChildInput">
+                    <br><br>
+                    <!-- <input type="text" placeholder="Your messege"  class="inputMessege" required> -->
+                     <input placeholder="Your messege..."  rows="5" required class="inputMessege">
+                     <br>
+                     <button onclick="formButton()">Send messege</button>
+                     </form>
+                </div>
+               
+            </div>
+        </section>
+        <br><br><br>
+        <section id="about">
+        <h1>About our Shop Store</h1>
+        <br>
+        <p>Welcome to ShopStore, your premier destination for quality products at affordable prices. 
+            We've been serving customers <br> worldwide with a 
+            carefully curated selection of electronics, 
+            jewelry, clothing, and more.
+            <br>
+            <br>
+Our mission is to provide exceptional shopping experience with fast shipping, 
+excellent customer service, and products that exceed expectations</p>
+     </section>
+        <footer>
+         <div class="firstColumn">
+            <br>
+            <h2 style="padding-left: 10px;">Shop store</h2>
+            <br>
+            <p style="color: #bdc3c7; font-size: 18px; padding-left: 8px;">Your trusted online shopping destination</p>
+            <br><br><br><br><br><br><br><br><br>
+            <h2 style="padding-left: 10px;">follow us</h2>
+            <br>
+            <i class="fa-brands fa-facebook" style="color: #bdc3c7; font-size: 40px; padding-left: 7px;"></i>
+            <i class="fa-brands fa-twitter" style="color: #bdc3c7; font-size: 40px; padding-left: 9px"></i>
+            <i class="fa-brands fa-instagram" style="color: #bdc3c7; font-size: 40px; padding-left: 11px"></i>
+            <i class="fa-brands fa-linkedin" style="color: #bdc3c7; font-size: 40px; padding-left: 13px"></i>
+         </div>
+         <div class="secondColumn">
+            <h2>Quick links</h2>
+            <ul>
+                <li><a href="#All-Products">Products</a></li>
+                <li><a href="#Best-sellers">Best sellers</a></li>
+                
+                <li><a href="#about">About us</a></li>
+                
+                <li><a href="#contact">Contact us</a></li>
+            </ul>
+         </div>
+         <div class="thirdColumn">
+            <h2>Quick links</h2>
+            <ul>
+                <li>Electronics</li>
+                <li>Jewelry</li>
+                
+                <li>Mens clothing</li>
+                
+                <li>Womens clothing</li>
+            </ul>
+         </div>
+         <div class="bottomRow">
+         <p style="color:#bdc3c7 ; font-size: 23px; display: flex; justify-content: center; align-items: center;
+          margin-top: 50px; align-self: center; text-align: center; " >© 2025 ShopStore. All rights reserved.</p>
+          </div>
+        </footer>
+       <script src="script.js">
+    
+      
+       </script>
+</body>
+</html>
